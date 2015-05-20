@@ -1,10 +1,19 @@
 Water points are broken! How can we tell what is broken, fixed, what should get funding, etc? Sadly, water points are not sentient. Luckily, they're surrounded by a collection of people with different roles.
 
-==Community Organization Representative (ORG)==
-The local population intimately knows what the statuses of their water points are. They have some money, a few resources, and can execute a few handyman repairs, but primarily need to stick close to home because life in general means long journeys don't make much sense.
-
-==Water Engineer (ENG)==
-Engineers are tasked with repairing and maintaining water points beyond the basic skills of the community members. They can travel across a few towns in a given day, and chose their destinations based on available information and personal connections. They often want to make some money, to keep their job, and to see people they connect with thrive.
-
 ==Ministry of Water (MOW)==
 The Ministry wants to see the whole country do well, but has no direct contact with communities nor their water points. They nominally direct engineers to fix a certain number of points, and dispatch resources based on their understanding (through the Water Point Mapping System) of broken/fixed status.
+* '''Headcount''': 1 or 2 people total fill this role. These might be participants with low mobility ability or divided attention.
+* '''Mobility''': Cannot move from their offices in some part of the room.
+* '''Ability''': Distributes resources - both parts and finance.
+
+==Community Organization Representative (ORG)==
+The local population intimately knows what the statuses of their water points are. They have some money, a few resources, and can execute a few handyman repairs, but primarily need to stick close to home because life in general means long journeys don't make much sense.
+* '''Headcount''': 70-80% of your attendees should represent communities.
+* '''Mobility''': Can find their own water points, and interact with any community directly adjacent to them.
+* '''Ability''': Knows about water points. Have some pooled resources with which to pay for parts and unexpected repairs. If it makes sense with the audience, can also perform handyman repairs.
+
+==Water Engineer (ENG)==
+Engineers are tasked with repairing and maintaining water points beyond the basic skills of the community members. They can interact (including checking) on 4 water points per turn, and chose their destinations based on available information and personal connections. They often want to make some money, to keep their job, and to see people they connect with thrive.
+* '''Headcount''': 20-30% of your attendees should be engineers.
+* '''Mobility''': Each engineer can interact with 4 water points per turn.
+* '''Ability''': Engineers can repair water points.
