@@ -1,5 +1,5 @@
 ### Water Points
-You'll need to print out water points. There should be 4 per [[roles#community-organization-representative-org|community]].
+You'll need to print out water points. There should be 4 per [community](roles#community-organization-representative-org).
 ![](https://farm8.staticflickr.com/7775/17908246515_08cfd36a64_b.jpg)
 
 ### Parts
